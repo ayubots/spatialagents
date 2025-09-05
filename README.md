@@ -1,2 +1,39 @@
-# spatialagents
-Spatial Agents are lifelike AI assistants for kiosks, tablets, and digital signage. This repo provides official logos, screenshots, and marketing assets for use in media, press, or documentation related to Spatial Agents.
+# Spatial Agents – Media & Image Assets  
+
+This repository contains official image assets, logos, screenshots, demo GIFs, and marketing materials for **Spatial Agents**, lifelike AI assistants designed for kiosks, tablets, and digital signage.  
+
+---
+
+## What Are Spatial Agents?  
+Spatial Agents are lifelike AI agents built for customer-facing roles in the real world — like hiring a robot, only more human. They learn your business, adapt to roles like receptionist, help desk, guide, product expert, and more, and work in your physical business space through tablets, iPads, digital signage kiosks, or any device you want.  
+
+---
+
+## Contents  
+- **/logos** – Brand logos and icons  
+- **/screenshots** – UI and demo captures  
+- **/infographics** – Explainers and visual guides  
+- **/social-banners** – Headers and promo images  
+---
+
+## Usage  
+These assets are intended for **marketing, press, and authorized partner use**.  
+Commercial or modified use without authorization is not permitted.  
+
+---
+
+## Learn More  
+For more information, demos, and updates, visit:  
+[Spatial Agents Website](https://spatialagents.app/)  
+
+---
+
+## License  
+Assets are provided for promotional and press purposes.  
+Unauthorized commercial or modified use requires explicit permission.  
+
+---
+
+## Inquiries  
+For press, partnership, or usage inquiries, please reach out to:  
+**spatialagents@ayubots.com**
